@@ -2,6 +2,8 @@
 
 write-npmstat makes it easy to collect, filter and save npm statistics to csv files.
 
+Visit our [documentation](https://veghdev.github.io/write-npmstat/) site for code reference.
+
 ## Initilaize a new WriteNpmStat class
 
 In these examples we initilaize a `WriteNpmStat ` class in order to collect statistics about `npm-stat-api` npm package.
