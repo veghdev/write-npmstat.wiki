@@ -80,3 +80,18 @@ const writenpmstat = new WriteNpmStat(targetPackage);
 
 writenpmstat.getNpmStat("2022-03", "2022-04-10");
 ```
+
+### `writeNpmStat`
+
+#### Example - Write npm statistics between `2022-01-01` and `2022-03-31`, grouped by month
+
+```js
+const WriteNpmStat = require("write-npmstat").default;
+
+const targetPackage = "npm-stat-api";
+const csvDir = "stats/npm-stat-api";
+const writenpmstat = new WriteNpmStat(targetPackage, csvDir);
+
+writenpmstat.datePeriod = "month";
+writenpmstat.writeNpmStat("2022", "2022-03");
+```
