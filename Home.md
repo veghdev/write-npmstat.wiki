@@ -65,3 +65,18 @@ const writenpmstat = new WriteNpmStat(targetPackage);
 
 writenpmstat.mergeStoredData = false;
 ```
+
+## Methods of the WriteNpmStat class
+
+### `getNpmStat`
+
+#### Example - Get npm statistics between `2022-03-01` and `2022-04-10`
+
+```js
+const WriteNpmStat = require("write-npmstat").default;
+
+const targetPackage = "npm-stat-api";
+const writenpmstat = new WriteNpmStat(targetPackage);
+
+writenpmstat.getNpmStat("2022-03", "2022-04-10");
+```
