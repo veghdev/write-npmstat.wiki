@@ -28,3 +28,40 @@ const targetPackage = "npm-stat-api";
 const csvDir = "stats/npm-stat-api";
 const writenpmstat = new WriteNpmStat(targetPackage, csvDir);
 ```
+
+## Properties of the WriteNpmStat class
+
+#### Example - Change `outDir`
+
+`outDir` can be changed or set at anytime.
+
+```js
+const WriteNpmStat = require("write-npmstat").default;
+
+const targetPackage = "npm-stat-api";
+const writenpmstat = new WriteNpmStat(targetPackage);
+
+writenpmstat.outDir = "stats/npm-stat-api";
+```
+
+#### Example - Change `datePeriod`
+
+```js
+const WriteNpmStat = require("write-npmstat").default;
+
+const targetPackage = "npm-stat-api";
+const writenpmstat = new WriteNpmStat(targetPackage);
+
+writenpmstat.datePeriod = "month";
+```
+
+#### Example - Change `mergeStoredData`
+
+```js
+const WriteNpmStat = require("write-npmstat").default;
+
+const targetPackage = "npm-stat-api";
+const writenpmstat = new WriteNpmStat(targetPackage);
+
+writenpmstat.mergeStoredData = false;
+```
