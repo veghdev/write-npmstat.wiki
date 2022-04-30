@@ -105,7 +105,9 @@ const WriteNpmStat = require("write-npmstat").default;
 const targetPackage = "npm-stat-api";
 const writenpmstat = new WriteNpmStat(targetPackage);
 
-writenpmstat.getNpmStat("2022-03", "2022-04-10");
+writenpmstat.getNpmStat("2022-03", "2022-04-10").then(stats => {
+    console.log(stats);
+});
 ```
 
 ### `getLastWeekNpmStat`
@@ -118,7 +120,9 @@ const WriteNpmStat = require("write-npmstat").default;
 const targetPackage = "npm-stat-api";
 const writenpmstat = new WriteNpmStat(targetPackage);
 
-writenpmstat.getLastWeekNpmStat();
+writenpmstat.getLastWeekNpmStat().then(stats => {
+    console.log(stats);
+});
 ```
 
 ### `writeNpmStat`
