@@ -8,6 +8,10 @@ Visit our [documentation](https://veghdev.github.io/write-npmstat/) site for cod
 
 In these examples we initilaize a `WriteNpmStat ` class in order to collect statistics about `npm-stat-api` npm package.
 
+Parameters:
+ - `packageName`: name of the target npm package
+ - `outDir`: path of the directory where the gathered data will be saved into csv files
+
 #### Example - Initilaize without `outDir`
 
 Because `outDir` is `null` the gathered statistics will be only printed to the console.
@@ -32,6 +36,11 @@ const writenpmstat = new WriteNpmStat(targetPackage, csvDir);
 ```
 
 ## Properties of the WriteNpmStat class
+
+Properties:
+ - `outDir`: path of the directory where the gathered data will be saved into csv files
+ - `datePeriod`: grouping of the statistics
+ - `mergeStoredData`: flag used to merge actual npm statistics with previously stored
 
 #### Example - Change `outDir`
 
@@ -72,6 +81,10 @@ writenpmstat.mergeStoredData = false;
 
 ### `getNpmStat`
 
+Parameters:
+ - `startDate`: start date of the statistics
+ - `endDate`: end date of the statistics
+
 #### Example - Get npm statistics between `2022-03-01` and `2022-04-10`
 
 ```js
@@ -84,6 +97,11 @@ writenpmstat.getNpmStat("2022-03", "2022-04-10");
 ```
 
 ### `writeNpmStat`
+
+Parameters:
+ - `startDate`: start date of the statistics
+ - `endDate`: end date of the statistics
+ - `postfix`: postfix of the csv file
 
 #### Example - Write npm statistics between `2022-01-01` and `2022-03-31`, grouped by month
 
