@@ -40,6 +40,7 @@ const writenpmstat = new WriteNpmStat(targetPackage, csvDir);
 Properties:
  - `outDir`: path of the directory where the gathered data will be saved into csv files
  - `datePeriod`: grouping of the statistics
+ - `writePackageName`: flag used to write the name of the package into a csv column
  - `mergeStoredData`: flag used to merge actual npm statistics with previously stored
 
 #### Example - Change `outDir`
@@ -64,6 +65,17 @@ const targetPackage = "npm-stat-api";
 const writenpmstat = new WriteNpmStat(targetPackage);
 
 writenpmstat.datePeriod = "month";
+```
+
+#### Example - Change `writePackageName`
+
+```js
+const WriteNpmStat = require("write-npmstat").default;
+
+const targetPackage = "npm-stat-api";
+const writenpmstat = new WriteNpmStat(targetPackage);
+
+writenpmstat.writePackageName = true;
 ```
 
 #### Example - Change `mergeStoredData`
