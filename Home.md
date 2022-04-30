@@ -155,4 +155,6 @@ const targetPackage = "npm-stat-api";
 const csvDir = "stats/npm-stat-api";
 
 const writenpmstat = new WriteLastWeekNpmStat(targetPackage, csvDir);
+
+writenpmstat.writeLastWeekNpmStat();
 ```
