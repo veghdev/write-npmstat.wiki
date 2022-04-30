@@ -108,6 +108,19 @@ const writenpmstat = new WriteNpmStat(targetPackage);
 writenpmstat.getNpmStat("2022-03", "2022-04-10");
 ```
 
+### `getLastWeekNpmStat`
+
+#### Example - Get last week npm statistics
+
+```js
+const WriteNpmStat = require("write-npmstat").default;
+
+const targetPackage = "npm-stat-api";
+const writenpmstat = new WriteNpmStat(targetPackage);
+
+writenpmstat.getLastWeekNpmStat();
+```
+
 ### `writeNpmStat`
 
 Parameters:
@@ -126,4 +139,20 @@ const writenpmstat = new WriteNpmStat(targetPackage, csvDir);
 
 writenpmstat.datePeriod = "month";
 writenpmstat.writeNpmStat("2022", "2022-03");
+```
+
+### `writeLastWeekNpmStat`
+
+Parameters:
+ - `postfix`: postfix of the csv file
+
+#### Example - Write last week npm statistics
+
+```js
+const WriteNpmStat = require("write-npmstat").default;
+
+const targetPackage = "npm-stat-api";
+const csvDir = "stats/npm-stat-api";
+
+const writenpmstat = new WriteLastWeekNpmStat(targetPackage, csvDir);
 ```
